@@ -65,3 +65,4 @@ def execute_db(query, args=()):
     cursor.close()
 
     return lastrowid if lastrowid else rowcount
+
