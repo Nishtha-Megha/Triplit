@@ -32,3 +32,14 @@ Thumbs.db
 
 # Temporary working directories
 tmpclaude-*/
+
+.env
+venv/
+venv_old/
+__pycache__/
+*.pyc
+triplit.sql
+create_db.py
+import_db.py
+test_tidb.py
+verify_db.py
