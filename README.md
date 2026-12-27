@@ -215,6 +215,11 @@ Developing TripLit helped me gain practical experience in:
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **Explore CarpeDiem SportsHub:**  
+[https://carpediem-web.onrender.com](https://carpediem-web.onrender.com)
+
 ## 👩‍💻 Developer
 
 **Nishtha Megha**
